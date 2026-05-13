@@ -1229,6 +1229,47 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* YouTube Video Section */}
+      <section className="container mx-auto px-4 py-20">
+        <motion.div
+          initial={{ opacity: 0, y: 50 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="text-center mb-12"
+        >
+          <h2 className="text-4xl md:text-6xl font-black text-gray-900 dark:text-white mb-6">
+            See B3 in{" "}
+            <span className="bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
+              Action
+            </span>
+          </h2>
+          <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+            Watch how B3 is transforming the way Nigerians exchange value
+          </p>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8 }}
+          className="max-w-4xl mx-auto"
+        >
+          <Card className="backdrop-blur-xl bg-white/80 dark:bg-gray-800/80 border-0 shadow-3xl shadow-emerald-100/50 dark:shadow-gray-900/50 rounded-3xl overflow-hidden">
+            <CardContent className="p-0">
+              <div className="relative w-full pt-[56.25%]">
+                <iframe
+                  className="absolute top-0 left-0 w-full h-full"
+                  src="https://www.youtube.com/embed/xO-QVXPeaAw"
+                  title="B3 - BringBackBarter Platform Overview"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            </CardContent>
+          </Card>
+        </motion.div>
+      </section>
+
       {/* CTA Section */}
       <section className="container mx-auto px-4 py-20">
         <motion.div
@@ -1592,7 +1633,7 @@ export default function HomePage() {
           >
             <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
               <p className="text-gray-500 text-center md:text-left">
-                &copy; 2025 B3 - BringBackBarter. Made with ❤️ for Nigeria. 🇳🇬
+                &copy; 2026 B3 - BringBackBarter. Made with ❤️ for Nigeria. 🇳🇬
               </p>
               <div className="flex items-center space-x-3">
                 <span className="text-gray-500 text-sm">Built by</span>
@@ -1601,7 +1642,7 @@ export default function HomePage() {
                     <Image src="/images/b9-logo.png" alt="B9Tech Logo" fill className="object-contain" />
                   </div>
                   <a
-                    href="https://b9techafrica.com"
+                    href="https://b9tech-consults.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-gray-400 font-medium hover:text-white underline"

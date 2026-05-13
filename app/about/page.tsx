@@ -41,9 +41,9 @@ const milestones = [
     icon: "🔨",
   },
   {
-    year: "2025",
+    year: "2026",
     title: "Community Launch",
-    description: "Official launch of the #BringBackBarter movement",
+    description: "Official launch of the #BringBackBarter movement and live operations",
     icon: "🚀",
   },
   {

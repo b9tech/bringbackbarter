@@ -257,19 +257,19 @@ export const COMMUNITY_PRINCIPLES = [
 export const LEGAL_DOCUMENTS = {
   terms: {
     title: "Terms & Conditions",
-    lastUpdated: "June 21, 2025",
+    lastUpdated: "May 13, 2026",
     version: "1.0",
     operator: "B9Tech Consult",
   },
   privacy: {
     title: "Privacy Policy",
-    lastUpdated: "June 21, 2025",
+    lastUpdated: "May 13, 2026",
     version: "1.0",
     compliance: "NDPR & GDPR",
   },
   guidelines: {
     title: "Community Guidelines",
-    lastUpdated: "June 21, 2025",
+    lastUpdated: "May 13, 2026",
     version: "1.0",
     focus: "#BringBackBarter Movement",
   },
